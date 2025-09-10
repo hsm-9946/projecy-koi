@@ -56,7 +56,7 @@ jobs:
           build_script.py
           
     - name: Upload executable
-      uses: actions/upload-artifact@v3
+      uses: actions/upload-artifact@v4
       with:
         name: ProjectKoi-Windows-Executable
         path: dist/ProjectKoi.exe
